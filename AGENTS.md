@@ -27,6 +27,14 @@ Scope and intent:
 - Changes should prioritize correctness, reproducibility, and safe reconciliation of portfolio state.
 - Any assumptions about official Parqet support should be treated as time-sensitive and verified before release.
 
+Automation target workflow (based on Parqet's finanzen.net zero import flow):
+
+- User downloads finanzen.net zero activity PDFs from the broker inbox/postbox.
+- User imports those PDFs into Parqet (drag-and-drop) to create/update activities.
+- Supported activity documents include buy, sell, and dividend/payout statements.
+- Current pain is repeated manual collection and upload of these PDFs over time.
+- This project should automate orchestration around that loop, while leaving Parqet parsing logic unchanged.
+
 ## Parqet
 
 - Parqet is a portfolio tracking platform where users analyze holdings, performance, and cash flows.
@@ -43,6 +51,7 @@ Scope and intent:
 - finanzen.net zero is the broker targeted by this project.
 - Users can already import finanzen.net zero documents in Parqet, but the process is still manual.
 - Broker website: https://www.finanzen.net/zero/
+- Import reference: https://parqet.com/de/blog/finanzen-net-zero
 
 <!--VITE PLUS START-->
 
