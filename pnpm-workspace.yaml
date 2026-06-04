@@ -1,0 +1,37 @@
+packages:
+  - e2e/*
+  - packages/*
+  - tools/*
+
+catalog:
+  "@types/debug": 4.1.13
+  "@types/lodash-es": 4.17.12
+  "@types/node": 25.6.0
+  "@vitest/browser-playwright": 4.1.5
+  "@vitest/coverage-v8": 4.1.5
+  debug: 4.4.3
+  lodash-es: 4.18.1
+  playwright: 1.59.1
+  typescript: 5.9.3
+  vite: npm:@voidzero-dev/vite-plus-core@0.1.20
+  vite-plus: 0.1.20
+  vitest: npm:@voidzero-dev/vite-plus-test@0.1.20
+
+catalogMode: strict
+
+engineStrict: true
+
+overrides:
+  typescript: "catalog:"
+  vite: "catalog:"
+  vitest: "catalog:"
+
+peerDependencyRules:
+  allowAny:
+    - vite
+    - vitest
+  allowedVersions:
+    vite: "*"
+    vitest: "*"
+
+saveExact: true

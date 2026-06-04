@@ -1,0 +1,7 @@
+{
+  "extends": "@robby-rabbitman/parqet-fzero-auto-sync-tools-typescript/config/node.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "allowImportingTsExtensions": true
+  }
+}

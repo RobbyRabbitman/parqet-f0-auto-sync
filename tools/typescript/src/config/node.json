@@ -1,0 +1,9 @@
+{
+  // A ts config for node projects.
+  "extends": "./js.json",
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "nodenext",
+    "types": ["node"]
+  }
+}

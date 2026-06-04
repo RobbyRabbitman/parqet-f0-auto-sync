@@ -1,0 +1,7 @@
+{
+  // A ts config for js (neutral) projects.
+  "extends": "./base.json",
+  "compilerOptions": {
+    "lib": ["ESNext"],
+  }
+}

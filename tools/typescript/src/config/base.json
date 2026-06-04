@@ -1,0 +1,30 @@
+{
+  "include": ["${configDir}/src/**/*", "${configDir}/src/**/*.json", "${configDir}/package.json"],
+  "compilerOptions": {
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noUncheckedIndexedAccess": true,
+    "noUnusedLocals": true,
+    "strict": true,
+
+    "resolveJsonModule": true,
+    "customConditions": ["@robby-rabbitman/parqet-fzero-auto-sync/source"],
+
+    "outDir": "${configDir}/dist",
+
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+
+    "emitDecoratorMetadata": false,
+    "experimentalDecorators": false,
+    "lib": ["ESNext"],
+    "moduleDetection": "force",
+    "target": "ESNext",
+
+    "skipLibCheck": true
+  }
+}

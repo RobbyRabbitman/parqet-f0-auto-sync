@@ -1,0 +1,17 @@
+{
+  "name": "@robby-rabbitman/parqet-fzero-auto-sync",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@types/debug": "catalog:",
+    "@types/node": "catalog:",
+    "@vitest/browser-playwright": "catalog:",
+    "@vitest/coverage-v8": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "engines": {
+    "node": "24.15.0"
+  },
+  "packageManager": "pnpm@11.5.1"
+}

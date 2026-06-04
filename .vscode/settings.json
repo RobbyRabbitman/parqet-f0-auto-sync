@@ -1,0 +1,28 @@
+{
+  "npm.scriptRunner": "vp",
+  "editor.defaultFormatter": "oxc.oxc-vscode",
+  "oxc.fmt.configPath": "./vite.config.ts",
+  "editor.formatOnSave": true,
+  "editor.formatOnSaveMode": "file",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.oxc": "explicit"
+  },
+  "files.associations": {
+    "**/typescript/src/config/*.json": "jsonc"
+  },
+  "json.schemas": [
+    {
+      "fileMatch": ["**/typescript/src/config/*.json"],
+      "url": "https://www.schemastore.org/tsconfig.json"
+    },
+    {
+      "fileMatch": ["**/angular.json", "**/angular.*.json", "!**/typescript/src/config/*.json"],
+      "url": "./node_modules/@angular/cli/lib/config/schema.json"
+    },
+    {
+      "fileMatch": ["**/ng-package.json"],
+      "url": "./node_modules/ng-packagr/ng-package.schema.json"
+    }
+  ],
+  "explorer.fileNesting.enabled": true
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@robby-rabbitman/parqet-fzero-auto-sync-tools-typescript",
+  "version": "0.0.0",
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "@robby-rabbitman/parqet-fzero-auto-sync/source": "./src/index.ts",
+      "default": "./dist/index.mjs"
+    },
+    "./package.json": "./package.json",
+    "./config/*.json": "./dist/config/*.json"
+  },
+  "publishConfig": {
+    "exports": {
+      ".": "./dist/index.mjs",
+      "./package.json": "./package.json",
+      "./config/*.json": "./dist/config/*.json"
+    }
+  },
+  "scripts": {
+    "postinstall": "vp pack"
+  },
+  "peerDependencies": {
+    "typescript": "catalog:"
+  }
+}

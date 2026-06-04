@@ -1,0 +1,8 @@
+{
+  // Represents the root of a ts project, that is structured via project references - https://www.typescriptlang.org/docs/handbook/project-references.html
+  // Can also be used to help IDEs understand different tsconfig files in the project, even though the build process does not use ts project references.
+  "compilerOptions": {
+    "composite": true
+  },
+  "files": []
+}
